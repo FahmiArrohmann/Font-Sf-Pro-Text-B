@@ -13,4 +13,4 @@
 
 2.Flash using Root Manager([Magisk](https://github.com/topjohnwu/Magisk) [Kernelsu](https://github.com/tiann/KernelSU) [APatch](https://github.com/bmax121/APatch))
 
-3. Reboot your Device 
+3.Reboot your Device 
